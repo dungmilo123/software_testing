@@ -1,0 +1,14 @@
+{
+  "tc_id": "NFR-04-01",
+  "title": "Single user load - Add course form",
+  "url_path": "/course/edit.php?category=1",
+  "concurrent_users": 1,
+  "limit_avg_s": 2.0,
+  "samples_s": [
+    0.1681
+  ],
+  "errors": [],
+  "avg_s": 0.1680665769999905,
+  "p95_s": 0.1680665769999905,
+  "max_s": 0.1680665769999905
+}

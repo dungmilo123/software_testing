@@ -1,0 +1,18 @@
+{
+  "tc_id": "NFR-04-05",
+  "title": "Five concurrent users - Course management",
+  "url_path": "/course/management.php",
+  "concurrent_users": 5,
+  "limit_avg_s": 2.0,
+  "samples_s": [
+    0.1247,
+    0.1239,
+    0.1374,
+    0.1412,
+    0.124
+  ],
+  "errors": [],
+  "avg_s": 0.13023648520047573,
+  "p95_s": 0.14115673900050751,
+  "max_s": 0.14115673900050751
+}

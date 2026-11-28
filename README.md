@@ -20,12 +20,21 @@ run_tests.py       runner: one line per test case ID in results/<tag>.csv/.json,
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt     # Chrome must be installed
 export MOODLE_BASE_URL=http://127.0.0.1:9501                          # site under test (default)
 .venv/bin/python run_tests.py setup/test_00_setup.py                   # once: users kt_s01..10, course KTC01
-.venv/bin/python run_tests.py level1/F005_auto_create_groups --tag L1_F005
-.venv/bin/python run_tests.py level2/F005_auto_create_groups --tag L2_F005
-.venv/bin/python run_tests.py nonfunctional/NFR-05_F005_accessibility --tag NFR05_F005
+.venv/bin/python run_tests.py level1/F001_quiz_settings --tag L1_F001
+.venv/bin/python run_tests.py level2/F001_quiz_settings --tag L2_F001
+.venv/bin/python run_tests.py nonfunctional/NFR-01_F001_performance --tag NFR01_F001
+.venv/bin/python run_tests.py level1/F002_assignment_settings --tag L1_F002
+.venv/bin/python run_tests.py level2/F002_assignment_settings --tag L2_F002
+.venv/bin/python run_tests.py nonfunctional/NFR-02_F002_xss --tag NFR02_F002
 .venv/bin/python run_tests.py level1/F003_grade_item --tag L1_F003
 .venv/bin/python run_tests.py level2/F003_grade_item --tag L2_F003
 .venv/bin/python run_tests.py nonfunctional/NFR-03_F003_access_control --tag NFR03_F003
+.venv/bin/python run_tests.py level1/F004_create_course --tag L1_F004
+.venv/bin/python run_tests.py level2/F004_create_course --tag L2_F004
+.venv/bin/python run_tests.py nonfunctional/NFR-04_F004_load --tag NFR04_F004
+.venv/bin/python run_tests.py level1/F005_auto_create_groups --tag L1_F005
+.venv/bin/python run_tests.py level2/F005_auto_create_groups --tag L2_F005
+.venv/bin/python run_tests.py nonfunctional/NFR-05_F005_accessibility --tag NFR05_F005
 .venv/bin/python run_tests.py setup/test_99_cleanup.py                 # at the very end
 ```
 

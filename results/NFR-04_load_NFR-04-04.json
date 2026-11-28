@@ -1,0 +1,14 @@
+{
+  "tc_id": "NFR-04-04",
+  "title": "Single user load - Course management",
+  "url_path": "/course/management.php",
+  "concurrent_users": 1,
+  "limit_avg_s": 2.0,
+  "samples_s": [
+    0.1238
+  ],
+  "errors": [],
+  "avg_s": 0.12376761499945133,
+  "p95_s": 0.12376761499945133,
+  "max_s": 0.12376761499945133
+}

@@ -1,9 +1,9 @@
 {
  "tag": "NFR02_F002",
- "base_url": "http://127.0.0.1:9501",
+ "base_url": "http://127.0.0.1:9514",
  "browser": "chrome",
- "started": "2026-11-28 16:20:37",
- "seconds": 95.6,
+ "started": "2026-11-29 04:24:17",
+ "seconds": 81.5,
  "total": 8,
  "passed": 6,
  "failed": 2,
@@ -22,7 +22,7 @@
    "data_file": "xss_cases.csv",
    "status": "PASS",
    "known_defect": "",
-   "seconds": 12.24,
+   "seconds": 10.33,
    "message": "",
    "screenshot": ""
   },
@@ -33,7 +33,7 @@
    "data_file": "xss_cases.csv",
    "status": "PASS",
    "known_defect": "",
-   "seconds": 9.68,
+   "seconds": 8.48,
    "message": "",
    "screenshot": ""
   },
@@ -44,7 +44,7 @@
    "data_file": "xss_cases.csv",
    "status": "FAIL",
    "known_defect": "NFR-02-D-01 Description stores a raw <script> that executes on the view page (admin-entered content)",
-   "seconds": 11.35,
+   "seconds": 9.69,
    "message": "Lists differ: [] != [\"NFR-02-03: JavaScript payload executed ([124 chars]02\"']\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n\"NFR-02-03: JavaScript payload executed (window.__xss='DESC')\"\n\n- []\n+ [\"NFR-02-03: JavaScript payload executed (window.__xss='DESC')\",\n+  'NFR-02-03/view: raw executable <script> payload found: '\n+  '\"<script>window.__xss=\\'DESC\\';alert(\\'XSSNFR02\"']",
    "screenshot": "results/screenshots/test_NFR_02_03.png"
   },
@@ -55,7 +55,7 @@
    "data_file": "xss_cases.csv",
    "status": "PASS",
    "known_defect": "",
-   "seconds": 11.73,
+   "seconds": 9.76,
    "message": "",
    "screenshot": ""
   },
@@ -66,7 +66,7 @@
    "data_file": "xss_cases.csv",
    "status": "PASS",
    "known_defect": "",
-   "seconds": 11.08,
+   "seconds": 9.93,
    "message": "",
    "screenshot": ""
   },
@@ -77,7 +77,7 @@
    "data_file": "xss_cases.csv",
    "status": "PASS",
    "known_defect": "",
-   "seconds": 11.72,
+   "seconds": 10.18,
    "message": "",
    "screenshot": ""
   },
@@ -88,7 +88,7 @@
    "data_file": "xss_cases.csv",
    "status": "FAIL",
    "known_defect": "NFR-02-D-01 Description stores a raw <script> that executes on the view page (admin-entered content)",
-   "seconds": 11.3,
+   "seconds": 9.74,
    "message": "Lists differ: [] != [\"NFR-02-07: JavaScript payload executed ([122 chars]02\"']\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n\"NFR-02-07: JavaScript payload executed (window.__xss='MIX')\"\n\n- []\n+ [\"NFR-02-07: JavaScript payload executed (window.__xss='MIX')\",\n+  'NFR-02-07/view: raw executable <script> payload found: '\n+  '\"<script>window.__xss=\\'MIX\\';alert(\\'XSSNFR02\"']",
    "screenshot": "results/screenshots/test_NFR_02_07.png"
   },
@@ -99,7 +99,7 @@
    "data_file": "xss_cases.csv",
    "status": "PASS",
    "known_defect": "",
-   "seconds": 11.94,
+   "seconds": 10.01,
    "message": "",
    "screenshot": ""
   }

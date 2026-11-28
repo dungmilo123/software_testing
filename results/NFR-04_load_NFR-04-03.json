@@ -1,0 +1,23 @@
+{
+  "tc_id": "NFR-04-03",
+  "title": "Ten concurrent users - Add course form",
+  "url_path": "/course/edit.php?category=1",
+  "concurrent_users": 10,
+  "limit_avg_s": 3.0,
+  "samples_s": [
+    0.1404,
+    0.1904,
+    0.1825,
+    0.1668,
+    0.1552,
+    0.1736,
+    0.3067,
+    0.1654,
+    0.2998,
+    0.3141
+  ],
+  "errors": [],
+  "avg_s": 0.20949156970000332,
+  "p95_s": 0.31412654499945347,
+  "max_s": 0.31412654499945347
+}
