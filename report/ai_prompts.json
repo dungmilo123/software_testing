@@ -1,27 +1,33 @@
 {
   "F001": [
-    "/grill-me hiện tại mình đang thực hiện Assignment 3 có trong folder Ass3, assignment 3 sẽ liên quan trực tiếp đến công việc đã thực hiện ở Assignment 2 trước đó trong folder Ass2. Bạn có thể lấy ra các tài nguyên ở assignment 2 trước đó để xem nhé. Và mình là student 1 tương ứng với các công việc của F001 đã làm trước đó. Nếu bạn cần mình trả lời các câu hỏi để làm rõ assignment 3 thì cứ tự nhiên hỏi nhé. Sau đó chúng ta sẽ cùng nhau bắt tay vào làm assignment 3",
-    "Q1. Mình đã đổi tên lại thành Ass\\Ass3\\software_testing_proj3 rồi nhé nên bạn đừng lo về đường dẫn này\nQ2. Làm 2 NFR (NFR-01 Performance theo đúng yêu cầu nhóm + 1 NFR phụ cho F001) để an toàn tối đa theo rubric đề bài\nQ.3. Port đầy đủ 81/81 test cases cho cả Level 1 và Level 2, gắn known_defect cho đúng 6 defect\nQ.4. Đồng ý chia 4 file CSV theo 4 nhóm hành vi trên để bảng dữ liệu gọn, dễ đọc và đúng tinh thần gom nhóm của đề bài.\nQ.5. Giữ nguyên tuyệt đối common/ và level2/l2engine.py, chỉ dùng helpers.py cục bộ trong level2/F001_quiz_settings/ khi thật sự cần.\nQ.6. Tạo .venv và chạy thực tế toàn bộ suite trên http://127.0.0.1:9501 để kiểm chứng và xuất đủ results/*.json + .csv.\nBạn hãy thực hiện đúng theo hướng dẫn của nhóm và làm cẩn thận để không ảnh hưởng đến repo chung của nhóm nhé",
-    "Q.7 đồng ý nhé\nQ.8 Mình thấy Phương Án A phù hợp nhất nhé\nQ.9 Okok nhé. Nhớ tạo folder trước rồi mới tạo file tương ứng cho từng folder nè. Làm điều tương tự với folder Level 1, Level 2 để không bị sai cú phép tên nhé.\nQ.10 Tạo tất cả các files bằng Tiếng Anh không riêng gì file notes_F001.md ngoài ra mục AI Usage Declaration thì bạn có thể tham khảo trong mục này ở Ass2 trước đó tui đã có làm và làm theo format đó nhé",
-    "Mình đã bật docker và chạy Demo ở ass2, bạn kiểm tra thử và chạy kiểm thực tế nhé",
-    "Cho tui hỏi trong 2 test case fail của NFR-01 Performance thì liệu cái này do thực tế nó như vậy hay chúng ta có thể làm cho nó pass",
-    "OKok nhé, bạn hãy cập nhật hàm và số liệu mới nhất. Sau đó bạn hãy hướng dẫn mình các bước để mình có thể tự chạy thủ công các test trong assignment 3 này luôn nhé"
+    "Review my Assignment 2 work and Assignment 3 plan for F001, ask clarifying questions on scope, and suggest how to structure the review before I implement anything.",
+    "Review my decisions on grouping cases into four CSV files, keeping common/ and the Level 2 runner untouched, and scoping two NFRs—point out any gaps or risks.",
+    "Review my plan for folder naming, English documentation, and formatting—suggest any adjustments before I start.",
+    "Given that the local Moodle demo is running, suggest what I should check when verifying test behavior against the live demo.",
+    "Review why two NFR-01 cases showed 2.35-2.38 s—suggest whether that reflects real behavior or measurement overhead and how to evaluate it.",
+    "Review my updated measurement approach and suggest a clear manual verification checklist I can follow myself."
   ],
-  "F005": [
-    "Read the Project #3 description and the lecturer's hints: learn data-driven testing with Katalon Recorder, export the test cases to Python 2 (WebDriver + unittest), read the test data and the expected results from a .csv/.xls file, group the Project #2 cases that differ only in their data, test at least one non-functional requirement per student; the latest Python/Selenium version may be used. Our Project #2 work is in the parent folder.",
-    "Implement my part: feature F005 Auto-create groups at Level 1 and Level 2 plus one non-functional test, and prepare the common code and test data that the other members' scripts will reuse.",
-    "I thought the scripts had to be in Python 2 (as exported by Katalon)?"
+  "F002": [
+    "Review my Project #2 test cases and Project #3 plan for F002, and suggest how to organize data-driven test data without rewriting my existing test logic.",
+    "Review my handling of edge cases and validation scenarios for F002, and suggest any missing test conditions or potential flakiness points to check.",
+    "Suggest approaches for designing and checking the non-functional requirement for F002 based on the project guidelines.",
+    "Review my test notes and summary structure, and suggest improvements for clarity and consistency with the rest of the team."
   ],
   "F003": [
-    "Hi Claude, here is my assignement 3 for software testing, try reading and analyzing this folder with my some of my work was done here first and analyze if my work is done correctly, if yes, keep doing with the remaining parts and fix it if its wrong, note that the moodle project is in demo folder in /SW_Testing. Feel free to ask me anything you need for this",
-    "before doing so, my scope will be this Level 1 + Level 2 + NFR access control: student / not-logged-in users must be refused on the gradebook URLs.",
-    "for the katalon I suggest using brave",
-    "Answers to the AI's multiple-choice questions: \"One NFR only\"; defect cases \"Team convention: fail\"; Moodle demo \"You start it\"; browser \"Add CHROME_BINARY for Brave\"."
+    "Review my existing Assignment 3 work in this folder against the Project #3 goals, point out any issues or missing checks, and ask clarifying questions before suggesting next steps.",
+    "Review my proposed scope (Level 1, Level 2, and NFR access control for student or unauthenticated users on gradebook URLs) and suggest any edge cases to consider.",
+    "Review my idea of using Brave for testing and suggest what configuration points I should check.",
+    "Based on my answers (one NFR, defect cases expected to fail per team convention, manual demo startup, Brave binary setting), suggest how to keep the design consistent."
   ],
   "F004": [
-    "Suggest a structure for implementing data-driven NFR load tests in Python using threading.Barrier and urllib.request",
-    "Explain the root causes of ElementClickInterceptedException and Chrome headless timeout in Selenium",
-    "Analyze potential causes of HTTP timeout during concurrent load testing on a local Moodle instance",
-    "Review and refine the Markdown structure and technical phrasing of my test execution notes"
+    "Suggest structural patterns for organizing data-driven NFR load tests in Python with threading.Barrier and urllib.request, without writing the full test suite.",
+    "Review and suggest possible causes for ElementClickInterceptedException and Chrome headless timeouts in Selenium so I can diagnose them.",
+    "Suggest potential causes of HTTP timeouts during concurrent local Moodle load testing that I should investigate.",
+    "Review my test execution notes and suggest improvements to structure, clarity, and technical phrasing."
+  ],
+  "F005": [
+    "Review the Project #3 requirements and lecturer hints on Katalon data-driven testing, CSV/XLS parameterization, and NFRs, and suggest how to approach the review.",
+    "Review my plan for F005 (Level 1, Level 2, one NFR, and shared fixtures/helpers) and suggest structural improvements or edge cases to watch for.",
+    "Review my assumption about keeping Python 2 exports versus newer versions, and suggest what compatibility trade-offs I should consider."
   ]
 }

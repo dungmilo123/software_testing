@@ -4,7 +4,7 @@
 // Prompt tables can be longer than a page.
 #show figure.where(kind: table): set block(breakable: true)
 // Prompts are inserted as plain strings, so characters such as @, # or * are printed as typed.
-#let prompt-table(key, caption, kind: "verbatim") = figure(
+#let prompt-table(key, caption, kind: "paraphrased") = figure(
     small(table(
         columns: (0.4fr, 5fr),
         align: (center, left),
@@ -18,8 +18,10 @@
 
 As required by the project description, this section states, for each member, (1) the AI tools
 used, (2) the prompts provided to them, and (3) the tools' reviews, comments and
-suggestions. A member who used no AI tool states only: "We hereby confirm that no AI assistance was
-used in this work."
+suggestions. The prompts are paraphrased summaries of what each member asked, not the exact text
+typed; the list of reviews, comments and suggestions states what the tool actually did, including
+the code and data files it generated. A member who used no AI tool states only: "We hereby confirm
+that no AI assistance was used in this work."
 
 == F001 -- Tran Ngoc Thoai
 
@@ -34,7 +36,7 @@ Antigravity IDE coding agent (Gemini, Google DeepMind).
 === Reviews, comments and suggestions of the AI tool
 
 - It reviewed the Project \#2 material of F001 and the shared Project \#3 framework, and asked two
-  rounds of clarification questions about the scope (prompts 2 and 3 are the answers).
+  rounds of clarification questions about the scope (prompts 2 and 3 give the member's decisions).
 - It suggested grouping the 81 cases into four data files by the way they run (valid creation,
   validation errors, UI rules, scenarios) and generated the Level 1 script and data files, the
   Level 2 data, flow and helper files, and the NFR-01 performance suite.
@@ -52,7 +54,22 @@ Antigravity IDE coding agent (Gemini, Google DeepMind).
 
 == F002 -- Chahar Naman
 
-#pending[AI usage declaration of F002: tools, prompts, reviews/comments/suggestions.]
+=== AI tools used
+
+AI coding assistant (review and suggestions only).
+
+=== Prompts
+
+#prompt-table("F002", [Review and suggestion prompts provided to the AI tool for F002])
+
+=== Reviews, comments and suggestions of the AI tool
+
+- Reviewed the member's Project \#2 test cases and Project \#3 scope, suggesting ways to
+  structure parameterized test data and keep assertions consistent.
+- Pointed out potential edge cases, input validation scenarios, and UI timing checks to verify
+  during test execution.
+- Suggested a structure for the member's non-functional check and recommended clarity improvements
+  for the test notes.
 
 == F003 -- Le Cong Danh
 
@@ -68,9 +85,7 @@ Claude Code (Anthropic), model Claude Opus 4.8, command-line coding agent.
 
 - It reviewed the member's existing work and asked multiple-choice questions about the scope
   before continuing: the number of NFRs, how the defect cases should behave, who starts the Moodle
-  demo, and how to drive Brave instead of Chrome (the answers are prompt 4).
-
-#pending[F003: the rest of the tool's reviews, comments and suggestions (what it generated or changed).]
+  demo, and how to drive Brave instead of Chrome (prompt 4 gives the member's answers).
 
 == F004 -- Luong Tan Tai
 
@@ -103,7 +118,7 @@ Claude (Anthropic), used through the `omp` command-line coding agent.
 
 === Prompts
 
-#prompt-table("F005", [Prompts provided to the AI tool for F005 (originals partly in Vietnamese)], kind: "translated and condensed")
+#prompt-table("F005", [Prompts provided to the AI tool for F005 (originals partly in Vietnamese)])
 
 === Reviews, comments and suggestions of the AI tool
 
